@@ -51,3 +51,22 @@ created by the scheduled run that started at the 20:00 opening, and the
 deliverable-completion work above also happened after the opening. This
 summary records that faithfully rather than presenting a synthetic
 post-opening session.
+
+## v2 改版记录（2026-12-20 晚，Asia/Shanghai）
+
+- 约 21:00 前后 — 首轮提交被 make.fun 拒绝，理由：与已有 entry 过于
+  相似、未提供新的自包含页面。首轮截止 2026-12-21 02:00，决定当晚改版
+  重新提交，而不是微调原作。
+- 约 21:05 起 — 委托 agent 在同一仓库目录基础上创作明显不同的 v2：
+  《气球邮差 · Balloon Post Canyon Courier》。与 v1《灯塔海岸飞行》的
+  区别：玩法从"追尾视角驾驶飞机穿目标环"换成"横版侧视热气球邮差"——
+  按住点火上升/松开下沉、按高度分层的反向风层借风漂移、热气流免费
+  爬升、向屋顶停机坪空投包裹按落点计分、燃料与包裹装载管理、撞鸟/
+  硬着陆扣命；视觉从海岸灯塔/跑道/仪表盘换成黄昏峡谷台地、河流、
+  条纹气球与小镇屋顶。仍为自包含单文件（根 `index.html` 与
+  `game/index.html` 同步，无外部请求），`main.ts` 与
+  `vendor/makefun-game.ts` 未改动，README 保留 make.fun badges 与任务
+  链接并更新介绍，`makefun.json` 标题更新为新游戏名。JS 语法自测通过，
+  4 张 screenshots 重新截取（ready / flying / delivery / paused）。
+  本次改版未登录任何账号、未签名、未付费；上传 GitHub 与重新提交由
+  主聊天与 cui 完成。
