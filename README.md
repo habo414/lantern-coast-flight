@@ -1,5 +1,11 @@
 # 灯塔海岸飞行 · Lantern Coast Flight
 
+![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/habo414/lantern-coast-flight/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/habo414/lantern-coast-flight/reward.svg)
+
+参赛任务：[Make the best flight game](https://make.fun/bounty/best-flight-game-20261220-1200)
+
 一款原创的单文件飞行游戏，为 make.fun「Make the best flight game」轮次
 （2026-12-20 20:00 Asia/Shanghai 开赛）现场创作。
 
