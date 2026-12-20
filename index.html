@@ -543,7 +543,7 @@ function drawPlane(){
     ctx.fillRect(0,0,W,H);
   }
 }
-function gauge(x,y,r,label,value,unit,min,max,color){
+function gauge(x,y,r,label,unit,value,min,max,color){
   ctx.save(); ctx.translate(x,y);
   ctx.fillStyle="rgba(10,16,38,.88)";
   ctx.beginPath(); ctx.arc(0,0,r,0,TAU); ctx.fill();

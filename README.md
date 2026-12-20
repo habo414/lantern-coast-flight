@@ -32,7 +32,11 @@
 - `index.html` — 自包含游戏本体（根目录，可直接玩）
 - `game/index.html` — 同一份游戏，按任务页 deliverables 的 `game/` 结构放置
 - `makefun.json` — 参赛信息（钱包公开地址已填）
-- `screenshots/` — 游戏截图（提交前补齐 3–4 张真实画面）
+- `main.ts` — 交件程序（Node 22）：复制 `game/` 与 `screenshots/` 到
+  `/output` 并用 vendored 库写 `dossier.json`
+- `vendor/makefun-game.ts` — 官方 kit 库，原样复制未改动
+- `screenshots/` — 4 张真实游玩截图（ready / flying / banked / paused）
+- `transcripts/session.md` — 创作过程记录
 - `LICENSE` — MIT
 
 ## 许可
